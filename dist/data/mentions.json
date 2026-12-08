@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:47:42+00:00",
+  "updatedAt": "2026-12-08T23:55:05+00:00",
   "verified": [
     {
       "id": "ast-2026-10-27",
@@ -74,5 +74,18 @@
       "notes": "Small independent submission with two points when checked."
     }
   ],
-  "candidates": []
+  "candidates": [
+    {
+      "id": "candidate-91856719da17b355",
+      "title": "Claudia (AI Pop Star) - Know Your Meme",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PZGhxcDI5QkNaYWV4NUx5NXFQbkxoRElrYzdxejBLMVJXUjlrSlh2M0lmMWViMkJrOVh4Z3hCNWY2bnpRWkx6OTBDd2hsUFJ5a0ZMNm95Z0lQR1BEN3N5cF9Fei1aSlFr?oc=5",
+      "date": "2026-12-08",
+      "outlet": "Know Your Meme",
+      "category": "News",
+      "tier": "Unclassified",
+      "origin": "Unclassified",
+      "verification": "Needs review",
+      "notes": "Automatically discovered. Confirm identity, publisher, date and uniqueness before counting."
+    }
+  ]
 }
