@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:25:23+00:00",
+  "updatedAt": "2027-01-01T20:40:45+00:00",
   "verified": [
     {
       "id": "ast-2026-10-27",
@@ -76,11 +76,11 @@
   ],
   "candidates": [
     {
-      "id": "candidate-e9e4ce087d1f634f",
-      "title": "Claudia AI in \"Orange Star (A Hundred Claudias) - Krea2, H3, Suno. #slopcore - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5IdFJ0LVRxeW41dENUeEdsb2pMaXlKc3YzcDFnQ0x0elU4QVdyQ0k2bDF3V25DYlc0TXFSUzRuUHpqdw?oc=5",
+      "id": "candidate-91856719da17b355",
+      "title": "Claudia (AI Pop Star) - Know Your Meme",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PZGhxcDI5QkNaYWV4NUx5NXFQbkxoRElrYzdxejBLMVJXUjlrSlh2M0lmMWViMkJrOVh4Z3hCNWY2bnpRWkx6OTBDd2hsUFJ5a0ZMNm95Z0lQR1BEN3N5cF9Fei1aSlFr?oc=5",
       "date": "2026-12-22",
-      "outlet": "YouTube",
+      "outlet": "Know Your Meme",
       "category": "News",
       "tier": "Unclassified",
       "origin": "Unclassified",
@@ -88,11 +88,11 @@
       "notes": "Automatically discovered. Confirm identity, publisher, date and uniqueness before counting."
     },
     {
-      "id": "candidate-5994e93faf23fa21",
-      "title": "An ‘AI Pop Star’ Named Claudia Is Helping the Trump Administration Recruit Staff - NOTUS",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yWWRJLXgzM3ZJMm9UcGNNdGxycU95dl9GbU91T0h6VWFNLWdVWkZkeC1YTTFqWkl5V2h0QXlqb3NyMTRyaEM2R3QtWFctZWM2bTVIRklNYjJobHQ4UXM0OHBvOTBZT1JFTWhvRzdLRmFGeFNnVzJ5QWJXaEY?oc=5",
-      "date": "2026-12-21",
-      "outlet": "NOTUS",
+      "id": "candidate-e9e4ce087d1f634f",
+      "title": "Claudia AI in \"Orange Star (A Hundred Claudias) - Krea2, H3, Suno. #slopcore - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5IdFJ0LVRxeW41dENUeEdsb2pMaXlKc3YzcDFnQ0x0elU4QVdyQ0k2bDF3V25DYlc0TXFSUzRuUHpqdw?oc=5",
+      "date": "2026-12-22",
+      "outlet": "YouTube",
       "category": "News",
       "tier": "Unclassified",
       "origin": "Unclassified",
@@ -112,11 +112,11 @@
       "notes": "Automatically discovered. Confirm identity, publisher, date and uniqueness before counting."
     },
     {
-      "id": "candidate-91856719da17b355",
-      "title": "Claudia (AI Pop Star) - Know Your Meme",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PZGhxcDI5QkNaYWV4NUx5NXFQbkxoRElrYzdxejBLMVJXUjlrSlh2M0lmMWViMkJrOVh4Z3hCNWY2bnpRWkx6OTBDd2hsUFJ5a0ZMNm95Z0lQR1BEN3N5cF9Fei1aSlFr?oc=5",
-      "date": "2026-12-09",
-      "outlet": "Know Your Meme",
+      "id": "candidate-5994e93faf23fa21",
+      "title": "An ‘AI Pop Star’ Named Claudia Is Helping the Trump Administration Recruit Staff - NOTUS",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yWWRJLXgzM3ZJMm9UcGNNdGxycU95dl9GbU91T0h6VWFNLWdVWkZkeC1YTTFqWkl5V2h0QXlqb3NyMTRyaEM2R3QtWFctZWM2bTVIRklNYjJobHQ4UXM0OHBvOTBZT1JFTWhvRzdLRmFGeFNnVzJ5QWJXaEY?oc=5",
+      "date": "2026-12-21",
+      "outlet": "NOTUS",
       "category": "News",
       "tier": "Unclassified",
       "origin": "Unclassified",
